@@ -3,141 +3,256 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio - Muhammad Amir Syarifuddin</title>
+    <title>Muhammad Amir Syarifuddin - Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Menggunakan Font Awesome untuk ikon -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Navbar -->
     <nav id="navbar">
-        <div class="nav-content">
-            <h1 class="logo">Amir.</h1>
+        <div class="nav-container">
+            <div class="logo"><i class="fas fa-layer-group"></i> Amir.</div>
             <ul class="nav-links">
-                <li><a href="#about">Tentang</a></li>
-                <li><a href="#education">Pendidikan</a></li>
-                <li><a href="#experience">Pengalaman</a></li>
-                <li><a href="#projects">Proyek</a></li>
-                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
+            <a href="#contact" class="btn-primary btn-nav">Hire Me</a>
         </div>
     </nav>
 
-    <header id="hero">
+    <!-- Hero Section -->
+    <header id="home" class="hero section-padding">
         <div class="hero-content">
-            <img src="https://via.placeholder.com/150" alt="Foto Profil Muhammad Amir Syarifuddin" class="profile-img">
-            <h1>Muhammad Amir Syarifuddin</h1>
-            <h2>Mahasiswa S1 Teknologi Informasi | Kepala Divisi PSDM</h2>
-            <p>Bekasi, Jawa Barat</p>
-            <div class="social-links">
-                <a href="mailto:ma9552905@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
-                <a href="https://www.linkedin.com/in/muhammadamirsyarifuddin/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://wa.me/6281285997396" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <span class="greeting"><i class="fas fa-bolt"></i> Welcome to my portfolio</span>
+            <h1>Hi, I'm <span class="text-purple">Muhammad Amir</span></h1>
+            <h2><span class="text-white">IT Student</span> & <span class="text-orange">HR Enthusiast</span></h2>
+            <p>Mahasiswa S1 Teknologi Informasi di UBSI dengan IPK 4.00. Menggabungkan keahlian teknis dalam infrastruktur jaringan dengan kemampuan manajemen dan administrasi SDM. Berorientasi pada performa tinggi dan efisiensi sistem.</p>
+            
+            <div class="hero-buttons">
+                <a href="Muhammad Amir Syarifuddin-resume.pdf" target="_blank" class="btn-primary">Download CV <i class="fas fa-download"></i></a>
+                <a href="#contact" class="btn-outline">Contact Me <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>6th</h3>
+                    <p>Semester</p>
+                </div>
+                <div class="stat-item">
+                    <h3>4.00</h3>
+                    <p>GPA Score</p>
+                </div>
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Tech Projects</p>
+                </div>
+                <div class="stat-item">
+                    <h3>2+</h3>
+                    <p>Years Org Exp</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <img src="foto-amir.jpg" alt="Muhammad Amir Syarifuddin" onerror="this.src='https://via.placeholder.com/400x400/1E202B/8B5CF6?text=Amir'">
+                <div class="status-badge"><i class="fas fa-check-circle"></i> Available to Work</div>
             </div>
         </div>
     </header>
 
-    <main>
-        <section id="about" class="container">
-            <h2 class="section-title">Tentang Saya</h2>
-            <p>Mahasiswa S1 Teknologi Informasi semester 6 yang memiliki pengalaman praktis dalam pengembangan sistem IT, administrasi, dan manajemen sumber daya manusia. Saat ini aktif memimpin berbagai program kerja sebagai Kepala Divisi PSDM di organisasi himpunan kampus (HMTI). Tertarik berkarir di bidang Corporate & Human Resource maupun Information Technology, dengan dedikasi untuk terus mengikuti perkembangan teknologi dan aktif dalam kegiatan seminar maupun organisasi.</p>
-        </section>
-
-        <section id="education" class="container">
-            <h2 class="section-title">Pendidikan</h2>
-            <div class="card">
-                <h3>Universitas Bina Sarana Informatika - Kaliabang, Bekasi</h3>
-                <p class="subtitle">S1 Teknologi Informasi (Semester 6) | IPK: 4.00/4.00</p>
-                <ul>
-                    <li>Mempertahankan rekor akademik dengan IPK sempurna.</li>
-                    <li>Menjabat sebagai Kepala Divisi PSDM di Himpunan Mahasiswa Teknologi Informasi (HMTI).</li>
-                </ul>
-            </div>
-        </section>
-
-        <section id="experience" class="container">
-            <h2 class="section-title">Pengalaman Organisasi</h2>
-            <div class="card">
-                <div class="card-header">
-                    <h3>Kepala Divisi Pengembangan Sumber Daya Manusia</h3>
-                    <span class="date">Feb 2025 - Des 2025</span>
+    <!-- What I Can Do (Skills) -->
+    <section id="skills" class="skills section-padding">
+        <h2 class="section-title">What I Can Do</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon text-purple"><i class="fas fa-network-wired"></i></div>
+                <h3>Network Infrastructure</h3>
+                <div class="tags">
+                    <span>Cisco Packet Tracer</span>
+                    <span>MikroTik (MTCNA)</span>
+                    <span>Multi-VLAN</span>
+                    <span>DHCP Relay</span>
                 </div>
-                <p class="subtitle">Himpunan Mahasiswa Teknologi Informasi - Kaliabang, Bekasi</p>
-                <ul>
-                    <li>Memimpin tim divisi PSDM dalam merancang dan mengeksekusi 3 program kerja strategis untuk pengembangan kompetensi dan soft skill mahasiswa TI.</li>
-                    <li>Sukses menyelenggarakan workshop Microsoft Excel (60+ peserta), studi banding (50+ peserta), serta kolaborasi turnamen e-sport antar 3 cabang HMTI.</li>
-                </ul>
             </div>
-            <div class="card">
-                <div class="card-header">
+            <div class="skill-card">
+                <div class="skill-icon text-orange"><i class="fas fa-users-cog"></i></div>
+                <h3>HR & Administration</h3>
+                <div class="tags">
+                    <span>PSDM Management</span>
+                    <span>Corporate Admin</span>
+                    <span>Event Organizing</span>
+                    <span>Surat Menyurat</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon text-blue"><i class="fas fa-code"></i></div>
+                <h3>Software & Web</h3>
+                <div class="tags">
+                    <span>Laravel</span>
+                    <span>MySQL / Database</span>
+                    <span>GitHub</span>
+                    <span>Figma Prototyping</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon text-green"><i class="fas fa-microchip"></i></div>
+                <h3>Hardware & IoT</h3>
+                <div class="tags">
+                    <span>ESP32 Config</span>
+                    <span>DHT22 Sensors</span>
+                    <span>NVMe Optimization</span>
+                    <span>Kali Linux</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="portfolio-header">
+            <h2 class="section-title">Featured Work</h2>
+            <a href="#" class="view-all">View All Projects <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="portfolio-grid">
+            <!-- Project 1 -->
+            <div class="portfolio-card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=600');">
+                    <span class="badge badge-purple">Networking</span>
+                </div>
+                <div class="card-content">
+                    <h3>Infrastruktur Jaringan Sekolah</h3>
+                    <p>Merancang topologi jaringan skala menengah, menerapkan segmentasi multi-VLAN, DHCP Relay, dan Wireless LAN Controller menggunakan Cisco Packet Tracer.</p>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="portfolio-card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600');">
+                    <span class="badge badge-orange">Web Dev</span>
+                </div>
+                <div class="card-content">
+                    <h3>Sistem "Moodify" & "Simanis"</h3>
+                    <p>Pengembangan sistem analisis sentimen dan aplikasi manajemen inventaris menggunakan Laravel. Melibatkan manajemen repositori GitHub dan migrasi database.</p>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="portfolio-card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=600');">
+                    <span class="badge badge-green">IoT System</span>
+                </div>
+                <div class="card-content">
+                    <h3>Sistem Mitigasi Kebakaran IoT</h3>
+                    <p>Pengembangan prototipe sistem mitigasi menggunakan mikrokontroler ESP32 dan sensor DHT22 yang disimulasikan melalui Wokwi sebelum implementasi fisik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work History & Credentials -->
+    <section id="history" class="history section-padding">
+        <h2 class="section-title">Work History & Credentials</h2>
+        <div class="history-container">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Feb 2025 - Des 2025</div>
+                    <h3>Kepala Divisi PSDM</h3>
+                    <h4>Himpunan Mahasiswa Teknologi Informasi (HMTI)</h4>
+                    <p>Memimpin perancangan dan eksekusi program kerja strategis termasuk Workshop Excel, studi banding antar organisasi, dan turnamen E-Sport.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Sep 2021 - Jul 2022</div>
                     <h3>Sekretaris Umum</h3>
-                    <span class="date">Sep 2021 - Jul 2022</span>
+                    <h4>Pengurus Asrama Al-Ghozali</h4>
+                    <p>Mengelola administrasi terpusat, pengarsipan surat, penyusunan notulensi, Berkas Sidang Pleno, hingga Laporan Pertanggungjawaban (LPJ).</p>
                 </div>
-                <p class="subtitle">Pengurus Asrama Al-Ghozali - Kota Kediri, Jawa Timur</p>
-                <ul>
-                    <li>Mengelola sistem administrasi asrama secara terpusat, mencakup pencatatan, penomoran, dan pengarsipan surat.</li>
-                    <li>Menyusun dokumentasi organisasi sesuai standar (notulensi rapat, Berkas Sidang Pleno, LPJ).</li>
-                </ul>
             </div>
-        </section>
+            
+            <div class="credentials-grid">
+                <div class="cred-card">
+                    <i class="fas fa-certificate text-purple"></i>
+                    <div>
+                        <h4>MTCNA</h4>
+                        <p>MikroTik Certified Network Associate</p>
+                    </div>
+                </div>
+                <div class="cred-card">
+                    <i class="fas fa-database text-orange"></i>
+                    <div>
+                        <h4>Database Foundation</h4>
+                        <p>Certified by PT Jidoka</p>
+                    </div>
+                </div>
+                <div class="cred-card">
+                    <i class="fas fa-graduation-cap text-blue"></i>
+                    <div>
+                        <h4>S1 Information Technology</h4>
+                        <p>Universitas Bina Sarana Informatika</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <section id="projects" class="container">
-            <h2 class="section-title">Proyek & Portofolio Teknis</h2>
-            <div class="grid-2">
-                <div class="card">
-                    <h3>Perancangan Infrastruktur Jaringan Sekolah</h3>
-                    <ul>
-                        <li>Merancang topologi jaringan skala menengah menggunakan Cisco Packet Tracer.</li>
-                        <li>Menerapkan segmentasi multi-VLAN dan mengonfigurasi DHCP Relay.</li>
-                        <li>Mengimplementasikan Wireless LAN Controller untuk jaringan nirkabel.</li>
-                    </ul>
+    <!-- Contact Form (Adapted for Static GitHub Pages) -->
+    <section id="contact" class="contact section-padding">
+        <div class="contact-header">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p>Mencari peluang internship dan kolaborasi proyek di area Corporate, Administration, HR, maupun IT Infrastructure.</p>
+            
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>ma9552905@gmail.com</p>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>Pengembangan Web "Moodify" & "Simanis"</h3>
-                    <p class="date">Sep 2023</p>
-                    <ul>
-                        <li>Mengembangkan sistem analisis sentimen dan aplikasi manajemen inventaris menggunakan Laravel.</li>
-                        <li>Mengelola migrasi database dan version control menggunakan repositori GitHub.</li>
-                    </ul>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone / WA</h4>
+                        <p>+62 812-8599-7396</p>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>Implementasi Jaringan MikroTik</h3>
-                    <ul>
-                        <li>Melakukan konfigurasi jaringan hands-on menggunakan router MikroTik dan Winbox.</li>
-                        <li>Mengelola routing lalu lintas data dan manajemen jaringan tingkat dasar.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="container">
-            <h2 class="section-title">Keahlian & Sertifikasi</h2>
-            <div class="skills-wrapper">
-                <div class="skill-category">
-                    <h3>Keahlian Teknis</h3>
-                    <p>Administration, Network Management, Network Configuration, Database Management, Project Management, Software Development.</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Soft Skills</h3>
-                    <p>Public Speaking, Teamwork, Communication, Time Management, Leadership, Problem Solving.</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Alat / Tools</h3>
-                    <p>Ms. Office, VS Code, GitHub, Winbox, Cisco Packet Tracer, Canva, Laragon, MySQL, phpMyAdmin, Project Libre.</p>
-                </div>
-                <div class="skill-category">
-                    <h3>Sertifikasi</h3>
-                    <ul>
-                        <li>MikroTik Certified Network Associate (MTCNA)</li>
-                        <li>Certified Database Foundation by PT Jidoka</li>
-                        <li>IT Camp HMTI</li>
-                    </ul>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Bekasi, Jawa Barat</p>
+                    </div>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+        
+        <div class="contact-form-container">
+            <!-- Solusi Web Statis: Menggunakan mailto action -->
+            <form action="mailto:ma9552905@gmail.com" method="post" enctype="text/plain" class="contact-form">
+                <div class="form-group">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="Email" placeholder="Your Email Address" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="Message" rows="5" placeholder="Your Message Here" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
 
     <footer>
-        <p>&copy; 2026 Muhammad Amir Syarifuddin. Didesain untuk GitHub Pages.</p>
+        <div class="footer-content">
+            <p>&copy; 2026 Muhammad Amir Syarifuddin. Hosted on GitHub Pages.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/muhammadamirsyarifuddin/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
     </footer>
 
     <script src="script.js"></script>
