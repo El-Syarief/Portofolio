@@ -11,15 +11,15 @@
     <!-- Navbar -->
     <nav id="navbar">
         <div class="nav-container">
-            <div class="logo"><i class="fas fa-layer-group"></i> Amir.</div>
+            <div class="logo"><a href="#home"><i class="fas fa-layer-group"></i> Amir.</a></div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Services</a></li>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#skills">Keahlian</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#experience">Pengalaman</a></li>
+                <li><a href="#contact">Kontak</a></li>
             </ul>
-            <a href="#contact" class="btn-primary btn-nav">Hire Me</a>
+            <a href="#contact" class="btn-primary btn-nav">Rekrut Saya</a>
         </div>
     </nav>
 
@@ -27,12 +27,12 @@
     <header id="home" class="hero section-padding">
         <div class="hero-content">
             <span class="greeting"><i class="fas fa-bolt"></i> Welcome to my portfolio</span>
-            <h1>Hi, I'm <span class="text-purple">Muhammad Amir</span></h1>
+            <h1>Hi, I'm <span class="text-purple">Muhammad Amir Syarifuddin</span></h1>
             <h2><span class="text-white">IT Student</span> & <span class="text-orange">HR Enthusiast</span></h2>
-            <p>Mahasiswa S1 Teknologi Informasi di UBSI dengan IPK 4.00. Menggabungkan keahlian teknis dalam infrastruktur jaringan dengan kemampuan manajemen dan administrasi SDM. Berorientasi pada performa tinggi dan efisiensi sistem.</p>
+            <p>Mahasiswa S1 Teknologi Informasi di Universitas Bina Sarana Informatika dengan IPK 4.00. Menggabungkan keahlian teknis dalam infrastruktur jaringan dengan kemampuan manajemen dan administrasi SDM. Berorientasi pada performa tinggi dan efisiensi sistem.</p>
             
             <div class="hero-buttons">
-                <a href="Muhammad Amir Syarifuddin-resume.pdf" target="_blank" class="btn-primary">Download CV <i class="fas fa-download"></i></a>
+                <a href="D:\KULIAH\PKL\Portofolio\Assets\Muhammad Amir Syarifuddin-resume.pdf" target="_blank" class="btn-primary">Download CV <i class="fas fa-download"></i></a>
                 <a href="#contact" class="btn-outline">Contact Me <i class="fas fa-arrow-right"></i></a>
             </div>
 
@@ -57,7 +57,7 @@
         </div>
         <div class="hero-image">
             <div class="image-wrapper">
-                <img src="foto-amir.jpg" alt="Muhammad Amir Syarifuddin" onerror="this.src='https://via.placeholder.com/400x400/1E202B/8B5CF6?text=Amir'">
+                <img src="D:\KULIAH\PKL\Portofolio\Assets\porto-image.png" alt="Muhammad Amir Syarifuddin" onerror="this.src='https://via.placeholder.com/400x400/1E202B/8B5CF6?text=Amir'">
                 <div class="status-badge"><i class="fas fa-check-circle"></i> Available to Work</div>
             </div>
         </div>
@@ -65,46 +65,69 @@
 
     <!-- What I Can Do (Skills) -->
     <section id="skills" class="skills section-padding">
-        <h2 class="section-title">What I Can Do</h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <div class="skill-icon text-purple"><i class="fas fa-network-wired"></i></div>
-                <h3>Network Infrastructure</h3>
-                <div class="tags">
-                    <span>Cisco Packet Tracer</span>
-                    <span>MikroTik (MTCNA)</span>
-                    <span>Multi-VLAN</span>
-                    <span>DHCP Relay</span>
+        <h2 class="section-title">Keahlian</h2>
+
+        <!-- Keahlian Teknis & Tools -->
+        <div class="skill-group">
+            <h3 class="group-title text-purple"><i class="fas fa-laptop-code"></i> Keahlian Teknis & Tools</h3>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon text-blue"><i class="fas fa-network-wired"></i></div>
+                    <h3>Network & IT Infra</h3>
+                    <div class="tags">
+                        <span>Network Management</span>
+                        <span>Network Configuration</span>
+                        <span>Cisco Packet Tracer</span>
+                        <span>Winbox</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon text-orange"><i class="fas fa-database"></i></div>
+                    <h3>Software & Database</h3>
+                    <div class="tags">
+                        <span>Software Development</span>
+                        <span>Database Management</span>
+                        <span>MySQL & phpMyAdmin</span>
+                        <span>VS Code & GitHub</span>
+                        <span>Laragon</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon text-green"><i class="fas fa-briefcase"></i></div>
+                    <h3>Admin & Project Management</h3>
+                    <div class="tags">
+                        <span>Administration</span>
+                        <span>Project Management</span>
+                        <span>Ms. Office (Word, Excel)</span>
+                        <span>Project Libre</span>
+                        <span>Canva</span>
+                    </div>
                 </div>
             </div>
-            <div class="skill-card">
-                <div class="skill-icon text-orange"><i class="fas fa-users-cog"></i></div>
-                <h3>HR & Administration</h3>
-                <div class="tags">
-                    <span>PSDM Management</span>
-                    <span>Corporate Admin</span>
-                    <span>Event Organizing</span>
-                    <span>Surat Menyurat</span>
+        </div>
+
+        <!-- Keahlian Interpersonal -->
+        <div class="skill-group">
+            <h3 class="group-title text-orange"><i class="fas fa-users"></i> Keahlian Interpersonal</h3>
+            <div class="skills-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+                <div class="skill-card">
+                    <div class="skill-icon text-purple"><i class="fas fa-comments"></i></div>
+                    <h3>Communication & Teamwork</h3>
+                    <div class="tags">
+                        <span>Public Speaking</span>
+                        <span>Communication Skills</span>
+                        <span>Teamwork</span>
+                    </div>
                 </div>
-            </div>
-            <div class="skill-card">
-                <div class="skill-icon text-blue"><i class="fas fa-code"></i></div>
-                <h3>Software & Web</h3>
-                <div class="tags">
-                    <span>Laravel</span>
-                    <span>MySQL / Database</span>
-                    <span>GitHub</span>
-                    <span>Figma Prototyping</span>
-                </div>
-            </div>
-            <div class="skill-card">
-                <div class="skill-icon text-green"><i class="fas fa-microchip"></i></div>
-                <h3>Hardware & IoT</h3>
-                <div class="tags">
-                    <span>ESP32 Config</span>
-                    <span>DHT22 Sensors</span>
-                    <span>NVMe Optimization</span>
-                    <span>Kali Linux</span>
+                <div class="skill-card">
+                    <div class="skill-icon text-blue"><i class="fas fa-user-tie"></i></div>
+                    <h3>Leadership & Management</h3>
+                    <div class="tags">
+                        <span>Leadership</span>
+                        <span>Time Management</span>
+                        <span>Problem Solving</span>
+                        <span>Adaptability</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -113,47 +136,91 @@
     <!-- Featured Work -->
     <section id="portfolio" class="portfolio section-padding">
         <div class="portfolio-header">
-            <h2 class="section-title">Featured Work</h2>
-            <a href="#" class="view-all">View All Projects <i class="fas fa-arrow-right"></i></a>
+            <h2 class="section-title">Proyek</h2>
         </div>
         <div class="portfolio-grid">
             <!-- Project 1 -->
             <div class="portfolio-card">
-                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=600');">
-                    <span class="badge badge-purple">Networking</span>
+                <div class="card-img" style="background-image: url('Assets/Topologi%20Jaringan.png');">
+                    <span class="badge badge-purple">Networking (Cisco)</span>
                 </div>
                 <div class="card-content">
                     <h3>Infrastruktur Jaringan Sekolah</h3>
                     <p>Merancang topologi jaringan skala menengah, menerapkan segmentasi multi-VLAN, DHCP Relay, dan Wireless LAN Controller menggunakan Cisco Packet Tracer.</p>
                 </div>
+                <div class="card-action">
+                    <a href="https://github.com/El-Syarief/Perancangan-Infastruktur-Jaringan-Sekolah---MPTI.git" target="_blank" class="btn-cyan">
+                        Lihat Detail <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
             </div>
             <!-- Project 2 -->
             <div class="portfolio-card">
-                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600');">
+                <div class="card-img" style="background-image: url('Assets/Simanis.png');">
                     <span class="badge badge-orange">Web Dev</span>
                 </div>
                 <div class="card-content">
-                    <h3>Sistem "Moodify" & "Simanis"</h3>
-                    <p>Pengembangan sistem analisis sentimen dan aplikasi manajemen inventaris menggunakan Laravel. Melibatkan manajemen repositori GitHub dan migrasi database.</p>
+                    <h3>Website "Simanis"</h3>
+                    <p>Pengembangan Website Sistem Manajemen Inventaris dan Keuangan menggunakan Laravel. Melibatkan manajemen repositori GitHub dan migrasi database.</p>
+                </div>
+                <div class="card-action">
+                    <a href="https://github.com/El-Syarief/Laravel-Smt-4.git" target="_blank" class="btn-cyan">
+                        Lihat Detail <i class="fas fa-external-link-alt"></i>
+                    </a>
                 </div>
             </div>
             <!-- Project 3 -->
             <div class="portfolio-card">
-                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=600');">
+                <div class="card-img" style="background-image: url('Assets/Moodify.png');">
+                    <span class="badge badge-orange">Web Dev</span>
+                </div>
+                <div class="card-content">
+                    <h3>Website "Moodify"</h3>
+                    <p>Pengembangan sistem analisis sentimen dan emosi platform media sosial 'X' menggunakan Flask. Melibatkan manajemen repositori GitHub dan migrasi database.</p>
+                </div>
+                <div class="card-action">
+                    <a href="https://github.com/idrishaidir/analisis-sentimen-dan-emosi.git" target="_blank" class="btn-cyan">
+                        Lihat Detail <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Project 4 -->
+            <div class="portfolio-card">
+                <div class="card-img" style="background-image: url('Assets/IoT-diagram.png');">
                     <span class="badge badge-green">IoT System</span>
                 </div>
                 <div class="card-content">
                     <h3>Sistem Mitigasi Kebakaran IoT</h3>
                     <p>Pengembangan prototipe sistem mitigasi menggunakan mikrokontroler ESP32 dan sensor DHT22 yang disimulasikan melalui Wokwi sebelum implementasi fisik.</p>
                 </div>
+                <div class="card-action">
+                    <a href="https://github.com/El-Syarief/IoT-Alarm-Mitigasi-Kebakaran---ESP32.git" target="_blank" class="btn-cyan">
+                        Lihat Detail <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Project 5 -->            
+            <div class="portfolio-card">
+                <div class="card-img" style="background-image: url('Assets/Serkom-MTCNA.jpg');">
+                    <span class="badge badge-blue">Networking (MikroTik)</span>
+                </div>
+                <div class="card-content">
+                    <h3>Implementasi Jaringan MikroTik & Winbox</h3>
+                    <p>Melakukan praktik konfigurasi jaringan hands-on menggunakan router MikroTik dan antarmuka Winbox untuk mengelola routing lalu lintas data dan manajemen jaringan tingkat dasar.</p>
+                </div>
+                <div class="card-action">
+                    <a href="https://drive.google.com/drive/folders/1P2F1hbiNj3DC56w4YQ5DUrhCsK9sN7OP?usp=sharing" target="_blank" class="btn-cyan">
+                        Lihat Detail <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Work History & Credentials -->
-    <section id="history" class="history section-padding">
-        <h2 class="section-title">Work History & Credentials</h2>
-        <div class="history-container">
+    <!-- Keorgansisasian -->
+    <section id="experience" class="history section-padding">
+        <h2 class="section-title">Pengalaman Organisasi</h2>
+        <div class="timeline-full">
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
@@ -170,77 +237,122 @@
                     <p>Mengelola administrasi terpusat, pengarsipan surat, penyusunan notulensi, Berkas Sidang Pleno, hingga Laporan Pertanggungjawaban (LPJ).</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Sertifikasi & Akademik -->
+    <section id="certificates" class="certifications section-padding" style="padding-top: 0;">
+        <h2 class="section-title">Sertifikasi & Akademik</h2>
+        <div class="credentials-grid">
             
-            <div class="credentials-grid">
-                <div class="cred-card">
-                    <i class="fas fa-certificate text-purple"></i>
-                    <div>
-                        <h4>MTCNA</h4>
-                        <p>MikroTik Certified Network Associate</p>
-                    </div>
-                </div>
-                <div class="cred-card">
-                    <i class="fas fa-database text-orange"></i>
-                    <div>
-                        <h4>Database Foundation</h4>
-                        <p>Certified by PT Jidoka</p>
-                    </div>
-                </div>
-                <div class="cred-card">
-                    <i class="fas fa-graduation-cap text-blue"></i>
-                    <div>
-                        <h4>S1 Information Technology</h4>
-                        <p>Universitas Bina Sarana Informatika</p>
-                    </div>
+            <div class="cred-card">
+                <div class="cred-icon"><i class="fas fa-certificate text-purple"></i></div>
+                <div class="cred-info">
+                    <h4>MTCNA</h4>
+                    <p>MikroTik Certified Network Associate</p>
+                    <a href="https://drive.google.com/file/d/16ocEzIXkKdEqgIbRQkGzrNUdE7uztp24/view?usp=sharing" target="_blank" class="btn-sm text-purple">
+                        <i class="fas fa-folder-open"></i> Lihat Sertifikat
+                    </a>
                 </div>
             </div>
+
+            <div class="cred-card">
+                <div class="cred-icon"><i class="fas fa-database text-orange"></i></div>
+                <div class="cred-info">
+                    <h4>Database Foundation</h4>
+                    <p>Certified by PT Jidoka</p>
+                    <a href="https://drive.google.com/file/d/1WmC2dXhTLft-IbdRBNQB9CJWcapgpM1B/view?usp=sharing" target="_blank" class="btn-sm text-orange">
+                        <i class="fas fa-folder-open"></i> Lihat Sertifikat
+                    </a>
+                </div>
+            </div>
+
+            <div class="cred-card">
+                <div class="cred-icon"><i class="fas fa-graduation-cap text-blue"></i></div>
+                <div class="cred-info">
+                    <h4>S1 Teknologi Informasi</h4>
+                    <p>Semester 6, Universitas BSI (IPK: 4.00)</p>
+                    <a href="https://drive.google.com/file/d/1FxGLLtrirTQmhnzzCOjD8AIq-6zKrF9n/view?usp=sharing" target="_blank" class="btn-sm text-blue">
+                        <i class="fas fa-file-alt"></i> Lihat Transkrip
+                    </a>
+                </div>
+            </div>
+            
+            <div class="cred-card">
+                <div class="cred-icon"><i class="fas fa-sitemap text-green"></i></div>
+                <div class="cred-info">
+                    <h4>Himpunan Mahasiswa TI</h4>
+                    <p>Periode Kepengurusan 2025</p>
+                    <a href="https://drive.google.com/file/d/14Yx-GBGvvRh-q7z-7GWIEBBWa0GKyUlU/view?usp=sharing" target="_blank" class="btn-sm text-green">
+                        <i class="fas fa-folder-open"></i> Lihat Dokumen
+                    </a>
+                </div>
+            </div>
+
         </div>
     </section>
 
     <!-- Contact Form (Adapted for Static GitHub Pages) -->
     <section id="contact" class="contact section-padding">
         <div class="contact-header">
-            <h2 class="section-title">Let's Work Together</h2>
+            <h2 class="section-title">Kontak</h2>
             <p>Mencari peluang internship dan kolaborasi proyek di area Corporate, Administration, HR, maupun IT Infrastructure.</p>
             
             <div class="contact-info">
-                <div class="info-item">
-                    <i class="fas fa-envelope"></i>
-                    <div>
-                        <h4>Email</h4>
-                        <p>ma9552905@gmail.com</p>
+                <a href="mailto:ma9552905@gmail.com" class="info-item-link">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>ma9552905@gmail.com</p>
+                        </div>
                     </div>
-                </div>
-                <div class="info-item">
-                    <i class="fas fa-phone"></i>
-                    <div>
-                        <h4>Phone / WA</h4>
-                        <p>+62 812-8599-7396</p>
+                </a>
+                
+                <a href="https://wa.me/6281285997396" target="_blank" class="info-item-link">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon / WA</h4>
+                            <p>+62 812-8599-7396</p>
+                        </div>
                     </div>
-                </div>
-                <div class="info-item">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <div>
-                        <h4>Location</h4>
-                        <p>Bekasi, Jawa Barat</p>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/muhammadamirsyarifuddin/" target="_blank" class="info-item-link">
+                    <div class="info-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>Muhammad Amir Syarifuddin</p>
+                        </div>
                     </div>
-                </div>
+                </a>
+                
+                <a href="https://github.com/El-Syarief" target="_blank" class="info-item-link">
+                    <div class="info-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p>El-Syarief</p>
+                        </div>
+                    </div>
+                </a>
             </div>
         </div>
         
         <div class="contact-form-container">
-            <!-- Solusi Web Statis: Menggunakan mailto action -->
-            <form action="mailto:ma9552905@gmail.com" method="post" enctype="text/plain" class="contact-form">
+            <form id="portfolioContactForm" class="contact-form">
                 <div class="form-group">
-                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="text" id="formName" placeholder="Your Name" required>
                 </div>
                 <div class="form-group">
-                    <input type="email" name="Email" placeholder="Your Email Address" required>
+                    <input type="email" id="formEmail" placeholder="Your Email Address" required>
                 </div>
                 <div class="form-group">
-                    <textarea name="Message" rows="5" placeholder="Your Message Here" required></textarea>
+                    <textarea id="formMessage" rows="5" placeholder="Your Message Here" required></textarea>
                 </div>
-                <button type="submit" class="btn-primary w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+                <button type="submit" class="btn-primary w-100">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
             </form>
         </div>
     </section>
@@ -248,10 +360,6 @@
     <footer>
         <div class="footer-content">
             <p>&copy; 2026 Muhammad Amir Syarifuddin. Hosted on GitHub Pages.</p>
-            <div class="footer-socials">
-                <a href="https://www.linkedin.com/in/muhammadamirsyarifuddin/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-github"></i></a>
-            </div>
         </div>
     </footer>
 

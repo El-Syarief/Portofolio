@@ -1,4 +1,3 @@
-// Menerapkan smooth scrolling untuk link navigasi
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -9,7 +8,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         const targetSection = document.querySelector(targetId);
         
         if (targetSection) {
-            // Mengambil tinggi navbar dinamis untuk offset
             const navHeight = document.querySelector('#navbar').offsetHeight;
             const targetPosition = targetSection.getBoundingClientRect().top + window.pageYOffset - navHeight;
             
@@ -21,7 +19,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Menambahkan efek background pada navbar saat di-scroll
 window.addEventListener('scroll', function() {
     const navbar = document.getElementById('navbar');
     if (window.scrollY > 50) {
@@ -29,4 +26,16 @@ window.addEventListener('scroll', function() {
     } else {
         navbar.style.boxShadow = 'none';
     }
+});
+
+document.getElementById('portfolioContactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const name = document.getElementById('formName').value;
+    const email = document.getElementById('formEmail').value;
+    const message = document.getElementById('formMessage').value;
+
+    const subject = encodeURIComponent(`Pesan Portofolio: ${name}`);
+    const body = encodeURIComponent(`Halo Amir,\n\nKamu mendapatkan pesan baru dari halaman portofolio.\n\nBerikut detailnya:\nNama: ${name}\nEmail Pengirim: ${email}\n\nPesan:\n"${message}"\n\n---\nPesan dikirim secara otomatis via tautan portofolio.`);
+
+    window.location.href = `mailto:ma9552905@gmail.com?subject=${subject}&body=${body}`;
 });
