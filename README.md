@@ -4,7 +4,7 @@ Sebuah website portofolio profesional yang dirancang untuk menampilkan rekam jej
 
 Website ini di-hosting sepenuhnya menggunakan **GitHub Pages**.
 
-🎯 **[Lihat Live Demo Website Disini](https://el-syarief.github.io)**
+🎯 **[Lihat Live Demo Website Disini](https://el-syarief.github.io/Portofolio/)**
 
 ---
 
