@@ -38,4 +38,25 @@ document.getElementById('portfolioContactForm').addEventListener('submit', funct
     const body = encodeURIComponent(`Halo Amir,\n\nKamu mendapatkan pesan baru dari halaman portofolio.\n\nBerikut detailnya:\nNama: ${name}\nEmail Pengirim: ${email}\n\nPesan:\n"${message}"\n\n---\nPesan dikirim secara otomatis via tautan portofolio.`);
 
     window.location.href = `mailto:ma9552905@gmail.com?subject=${subject}&body=${body}`;
+    document.getElementById('portfolioContactForm').reset();
+});
+
+const mobileMenu = document.getElementById('mobile-menu');
+const navLinks = document.querySelector('.nav-links');
+
+mobileMenu.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    const icon = mobileMenu.querySelector('i');
+    if(navLinks.classList.contains('active')){
+        icon.classList.replace('fa-bars', 'fa-times');
+    } else {
+        icon.classList.replace('fa-times', 'fa-bars');
+    }
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        mobileMenu.querySelector('i').classList.replace('fa-times', 'fa-bars');
+    });
 });
