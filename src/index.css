@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #f4f1ea;
+  --bg-surface: #faf8f4;
+  --bg-elevated: #eae5da;
+  --bg-header: rgba(244, 241, 234, 0.92);
+
+  --ink-primary: #121211;
+  --ink-secondary: #3e3d3a;
+  --ink-muted: #65635d;
+
+  --pine: #0f5c4d;
+  --pine-hover: #0a463a;
+  --pine-soft: rgba(15, 92, 77, 0.08);
+  --pine-border: rgba(15, 92, 77, 0.3);
+  --pine-contrast: #faf8f4;
+
+  --grid-line: rgba(18, 18, 17, 0.14);
+  --grid-line-strong: rgba(18, 18, 17, 0.28);
+
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+[data-theme="dark"] {
+  --bg-paper: #0e0f0e;
+  --bg-surface: #141615;
+  --bg-elevated: #1d211e;
+  --bg-header: rgba(14, 15, 14, 0.92);
+
+  --ink-primary: #f2efe9;
+  --ink-secondary: #c5c2b9;
+  --ink-muted: #8f8d85;
+
+  --pine: #38b296;
+  --pine-hover: #52cbb0;
+  --pine-soft: rgba(56, 178, 150, 0.12);
+  --pine-border: rgba(56, 178, 150, 0.34);
+  --pine-contrast: #0b0d0c;
+
+  --grid-line: rgba(242, 239, 233, 0.13);
+  --grid-line-strong: rgba(242, 239, 233, 0.28);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-paper);
+    color: var(--ink-secondary);
+    font-family: var(--font-sans);
+    scroll-padding-top: 108px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--ink-secondary);
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  ::selection {
+    background-color: var(--pine);
+    color: var(--pine-contrast);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--pine);
+    outline-offset: 2px;
+  }
+}
+
+/* Typography utilities */
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+/* Archival Swiss grid borders */
+.border-grid {
+  border-color: var(--grid-line);
+}
+
+.border-grid-strong {
+  border-color: var(--grid-line-strong);
+}
+
+/* Subtle archival film grain overlay (non-interactive) */
+.paper-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.032;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+}
+
+[data-theme="dark"] .paper-grain {
+  opacity: 0.045;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 120;
+  background-color: var(--pine);
+  color: var(--pine-contrast);
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  transform: translateY(-200%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Hero editorial word mask with generous glyph buffer so serif descenders & italics never clip */
+.hero-line-mask {
+  overflow: hidden;
+  display: block;
+  padding-top: 0.08em;
+  padding-bottom: 0.24em;
+  padding-inline: 0.1em;
+  margin-top: -0.08em;
+  margin-bottom: -0.22em;
+  margin-inline: -0.1em;
+}
+
+/* Independent scrollable panels (Modal, Drawer, Project Preview) */
+.panel-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--grid-line-strong) transparent;
+}
+
+.panel-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.panel-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.panel-scroll::-webkit-scrollbar-thumb {
+  background: var(--grid-line-strong);
+}
+
+.panel-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--pine);
+}
+
+/* Custom slim scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-paper);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--grid-line-strong);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pine);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
