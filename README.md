@@ -29,7 +29,3 @@ npm run dev
 npm run build
 npm run preview
 ```
-
-## Pengaturan GitHub Pages (Sekali Saja)
-
-Pada repositori GitHub, buka **Settings -> Pages -> Build and deployment -> Source**, lalu pilih **GitHub Actions**. Setelah itu, setiap push ke branch `main` akan otomatis membangun dan memublikasikan situs ke `/Portofolio/`.
